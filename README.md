@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:161b22&height=150&section=header&text=saadev&fontColor=ffffff&fontSize=52&fontAlign=50&fontAlignY=50&animation=fadeIn" width="100%" alt="saadev"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:0d1117,100:000000&height=200&section=header&text=Saad%20Vision&fontColor=ffffff&fontSize=60&fontAlign=50&fontAlignY=50&animation=fadeIn" width="100%" alt="Saad Vision"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1000&color=C9D1D9&center=true&vCenter=true&width=620&height=40&lines=Shopify+Partner+%C2%B7+Web+Developer;High-converting+e-commerce+stores;HTML+%C2%B7+CSS+%C2%B7+JavaScript+%C2%B7+React" alt="typing"/>
 
@@ -68,7 +68,10 @@ craft     : clean code, fast pages, modern responsive design
 
 **Need a store that actually converts? Let's talk.**
 
-<a href="mailto:saadannadev@gmail.com"><img src="https://img.shields.io/badge/saadannadev%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117&color=21262d"/></a>
+<a href="mailto:saadannadev@gmail.com"><img src="https://img.shields.io/badge/EMAIL-saadannadev%40gmail.com-21262d?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117"/></a>
+<br/>
+<a href="https://x.com/saadvisionn"><img src="https://img.shields.io/badge/X-%40saadvisionn-21262d?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117"/></a>
+<a href="https://www.instagram.com/saadvisionn/"><img src="https://img.shields.io/badge/INSTAGRAM-%40saadvisionn-21262d?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117"/></a>
 
 <br/><br/>
 
