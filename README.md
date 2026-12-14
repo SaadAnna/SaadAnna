@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:0d1117,100:000000&height=200&section=header&text=Saad%20Vision&fontColor=ffffff&fontSize=60&fontAlign=50&fontAlignY=50&animation=fadeIn" width="100%" alt="Saad Vision"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:0d1117,100:000000&height=180&section=header&text=S%20A%20A%20D%20%20%20%20V%20I%20S%20I%20O%20N&fontColor=ffffff&fontSize=40&fontAlign=50&fontAlignY=50&animation=fadeIn" width="100%" alt="SAAD VISION"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1000&color=C9D1D9&center=true&vCenter=true&width=620&height=40&lines=Shopify+Partner+%C2%B7+Web+Developer;High-converting+e-commerce+stores;HTML+%C2%B7+CSS+%C2%B7+JavaScript+%C2%B7+React" alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=8B949E&center=true&vCenter=true&width=620&height=36&lines=Shopify+Partner+%C2%B7+Web+Developer;High-converting+e-commerce+stores;HTML+%C2%B7+CSS+%C2%B7+JavaScript+%C2%B7+React" alt="typing"/>
 
 <br/>
 
